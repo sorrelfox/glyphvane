@@ -31,7 +31,7 @@ typst-pdf = { workspace = true, optional = true }
 # PDF page raster (the PDF viewer, embeds, previews), without its embedded
 # fallback fonts (MIT OR Apache-2.0). Typst pulls in hayro 0.7 through
 # typst-svg; this newer one sits beside it.
-hayro = { version = "=0.9.0", default-features = false, optional = true }
+hayro = { version = "=0.10.0", default-features = false, optional = true }
 
 # The helper's address-space limit.
 [target.'cfg(target_os = "linux")'.dependencies]
